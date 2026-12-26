@@ -1,0 +1,22 @@
+organization_id: ORG-SOLOPRENURE-GROUP
+capabilities:
+  - id: CAP-RESEARCH
+    name: Research and intelligence
+    provider_department_id: D01
+    availability: shared
+  - id: CAP-STRATEGY
+    name: Strategy and business management
+    provider_department_id: D02
+    availability: shared
+  - id: CAP-PRODUCT
+    name: Product and engineering
+    provider_department_id: D03
+    availability: shared
+  - id: CAP-MARKETING
+    name: Marketing and sales
+    provider_department_id: D04
+    availability: shared
+  - id: CAP-OPERATIONS
+    name: Operations and corporate services
+    provider_department_id: D05
+    availability: shared

@@ -1,0 +1,12 @@
+id: D02
+name: Strategy & Business Management
+mandate: Discover, evaluate, and manage viable business opportunities.
+responsibilities: [entrepreneurship, opportunity discovery, business strategy, business analysis, feasibility studies, financial planning, business management]
+capabilities: [strategy, feasibility, planning, management]
+supervisor: founder
+agents: []
+teams: []
+dependencies: [D01]
+deliverables: [strategies, feasibility studies, plans]
+governance_policies: [governance/approval-policy.md, governance/security-policy.md]
+performance_indicators: [decision quality, forecast quality, outcome achievement]

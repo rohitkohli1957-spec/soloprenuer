@@ -1,0 +1,12 @@
+id: D00
+name: Department Name
+mandate: Define the persistent capability.
+responsibilities: []
+capabilities: []
+supervisor: founder
+agents: []
+teams: []
+dependencies: []
+deliverables: []
+governance_policies: [governance/approval-policy.md, governance/security-policy.md]
+performance_indicators: []

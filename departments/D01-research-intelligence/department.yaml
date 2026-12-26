@@ -1,0 +1,12 @@
+id: D01
+name: Research & Intelligence
+mandate: Produce reliable evidence, insight, and organizational knowledge.
+responsibilities: [general research, scientific research, technology research, market intelligence, data analysis, experimental research, evidence validation, knowledge management]
+capabilities: [research, analysis, validation, synthesis]
+supervisor: founder
+agents: []
+teams: []
+dependencies: []
+deliverables: [research briefs, validated evidence, intelligence reports]
+governance_policies: [governance/approval-policy.md, governance/security-policy.md]
+performance_indicators: [evidence quality, timeliness, traceability]

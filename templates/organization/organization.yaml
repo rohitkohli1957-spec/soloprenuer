@@ -1,0 +1,13 @@
+id: ORG-REPLACE-ME
+name: Organization Name
+type: company
+status: proposed
+parent_organization_id: ORG-SOLOPRENURE-GROUP
+purpose: Define the organization's purpose.
+owned_departments: []
+shared_departments: []
+child_organizations: []
+consumed_capabilities: []
+governance:
+  approval_policy: governance/approval-policy.md
+  security_policy: governance/security-policy.md

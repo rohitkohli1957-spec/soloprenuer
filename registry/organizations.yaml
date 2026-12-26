@@ -1,0 +1,6 @@
+organizations:
+  - id: ORG-SOLOPRENURE-GROUP
+    path: organization/organization.yaml
+    parent_organization_id: null
+    status: active
+    children: []

@@ -1,0 +1,10 @@
+status: proposed
+objectives:
+  - id: OBJ-001
+    statement: Establish a reusable, industry-independent organizational capability system.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+  - id: OBJ-002
+    statement: Enable parent and child organizations to combine dedicated and shared capabilities without duplicating canonical definitions.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed

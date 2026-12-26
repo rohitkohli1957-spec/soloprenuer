@@ -1,0 +1,12 @@
+id: D05
+name: Operations & Corporate Services
+mandate: Operate businesses reliably and manage corporate obligations.
+responsibilities: [business operations, customer support, finance, accounting, procurement, legal compliance, risk management, administration]
+capabilities: [operations, support, finance, compliance, risk]
+supervisor: founder
+agents: []
+teams: []
+dependencies: [D02, D03, D04]
+deliverables: [operating procedures, reports, support outcomes, compliance records]
+governance_policies: [governance/approval-policy.md, governance/security-policy.md]
+performance_indicators: [reliability, response time, control compliance]

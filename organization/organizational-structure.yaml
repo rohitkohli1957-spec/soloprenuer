@@ -1,0 +1,21 @@
+organization_id: ORG-SOLOPRENURE-GROUP
+parent_organization_id: null
+children: []
+departments:
+  - id: D01
+    ownership: dedicated
+    definition_path: departments/D01-research-intelligence/department.yaml
+  - id: D02
+    ownership: dedicated
+    definition_path: departments/D02-strategy-business-management/department.yaml
+  - id: D03
+    ownership: dedicated
+    definition_path: departments/D03-product-engineering/department.yaml
+  - id: D04
+    ownership: dedicated
+    definition_path: departments/D04-marketing-sales/department.yaml
+  - id: D05
+    ownership: dedicated
+    definition_path: departments/D05-operations-corporate-services/department.yaml
+agents: []
+teams: []

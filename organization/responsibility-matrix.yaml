@@ -1,0 +1,18 @@
+organization_id: ORG-SOLOPRENURE-GROUP
+status: proposed
+responsibilities:
+  - area: organizational governance and shared policies
+    group: accountable
+    company: consulted
+  - area: company-specific strategy and operating decisions
+    group: consulted
+    company: accountable
+  - area: shared capability definitions
+    group: accountable
+    company: consumer
+  - area: company-specific departments and agents
+    group: consulted
+    company: accountable
+  - area: material decisions and external commitments
+    group: approver
+    company: proposer

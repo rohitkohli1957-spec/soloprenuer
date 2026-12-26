@@ -1,0 +1,12 @@
+id: D03
+name: Product & Engineering
+mandate: Turn validated opportunities into quality products and services.
+responsibilities: [product management, research and development, design, architecture, engineering, quality assurance, product delivery]
+capabilities: [product, design, architecture, engineering, quality assurance]
+supervisor: founder
+agents: []
+teams: []
+dependencies: [D01, D02]
+deliverables: [product specifications, designs, implementations, releases]
+governance_policies: [governance/approval-policy.md, governance/security-policy.md]
+performance_indicators: [quality, delivery predictability, customer value]

@@ -1,0 +1,10 @@
+id: TOOL00
+name: Tool Name
+purpose: Describe the executable capability.
+input_contract: {}
+output_contract: {}
+authentication: Describe secret handling without storing secrets.
+permissions: []
+constraints: []
+error_handling: []
+integration: Describe API, MCP, CLI, database, or application integration.

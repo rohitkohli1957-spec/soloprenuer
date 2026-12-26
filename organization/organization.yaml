@@ -1,0 +1,18 @@
+id: ORG-SOLOPRENURE-GROUP
+name: Soloprenure Group
+type: parent
+status: active
+parent_organization_id: null
+purpose: Establish, manage, and operate multiple businesses through reusable professional capabilities.
+owned_departments:
+  - D01
+  - D02
+  - D03
+  - D04
+  - D05
+shared_departments: []
+child_organizations: []
+consumed_capabilities: []
+governance:
+  approval_policy: governance/approval-policy.md
+  security_policy: governance/security-policy.md

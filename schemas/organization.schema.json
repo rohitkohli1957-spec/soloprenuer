@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://soloprenure.group/schemas/organization.schema.json",
+  "type": "object",
+  "required": ["id", "name", "type", "status", "parent_organization_id", "purpose", "owned_departments", "shared_departments", "child_organizations", "consumed_capabilities", "governance"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^ORG-[A-Z0-9-]+$"},
+    "name": {"type": "string", "minLength": 1},
+    "type": {"enum": ["parent", "company", "subsidiary", "other"]},
+    "status": {"enum": ["proposed", "active", "inactive"]},
+    "parent_organization_id": {"type": ["string", "null"]},
+    "purpose": {"type": "string"},
+    "owned_departments": {"type": "array", "items": {"type": "string"}},
+    "shared_departments": {"type": "array", "items": {"type": "string"}},
+    "child_organizations": {"type": "array", "items": {"type": "string", "pattern": "^ORG-[A-Z0-9-]+$"}},
+    "consumed_capabilities": {"type": "array", "items": {"type": "string"}},
+    "governance": {"type": "object", "required": ["approval_policy", "security_policy"], "properties": {"approval_policy": {"type": "string"}, "security_policy": {"type": "string"}}, "additionalProperties": false}
+  },
+  "additionalProperties": false
+}

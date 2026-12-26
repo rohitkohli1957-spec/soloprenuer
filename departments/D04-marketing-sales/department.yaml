@@ -1,0 +1,12 @@
+id: D04
+name: Marketing & Sales
+mandate: Create demand, acquire customers, and grow distribution.
+responsibilities: [branding, marketing, lead generation, sales, distribution, customer acquisition]
+capabilities: [brand, demand generation, sales, distribution]
+supervisor: founder
+agents: []
+teams: []
+dependencies: [D02, D03]
+deliverables: [campaigns, qualified leads, sales, channel plans]
+governance_policies: [governance/approval-policy.md, governance/security-policy.md]
+performance_indicators: [qualified pipeline, conversion, acquisition efficiency]

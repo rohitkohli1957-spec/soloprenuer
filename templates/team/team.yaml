@@ -1,0 +1,10 @@
+id: T00
+objective: Define the team objective.
+supervisor: null
+participants: []
+required_skills: []
+collaboration_pattern: sequential
+inputs: []
+outputs: []
+completion_criteria: []
+constraints: []
