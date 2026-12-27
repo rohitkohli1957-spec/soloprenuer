@@ -1,6 +1,6 @@
 # Charter — Soloprenure Group
 
-**Status:** Proposed consolidated charter for founder review. GOV-01 and GOV-02 explicitly approved by the founder.
+**Status:** Proposed consolidated charter for founder review. GOV-01, GOV-02 and GOV-03 explicitly approved by the founder.
 
 ## 1. Identity and mandate
 Soloprenure Group is the parent organization for multiple businesses. It owns shared governance, capability definitions, organizational knowledge, resource policy, and cross-department collaboration. Its purpose is to create sustainable businesses, exceptional products, innovation and lasting impact while enabling founder independence and development. This is an internal organizational mandate, not a legal incorporation instrument.
@@ -33,6 +33,9 @@ Lower-level definitions must conform to higher-level mandates and applicable man
 | D4 Material commitment | Additional expenditure or resource allocation, hiring, contracts, borrowing and ownership changes | Founder |
 
 D1 and D2 are bounded by approved objectives, policies, resources, access and responsibilities. They do not authorize new initiatives or additional allocations. The founder retains approval authority for material decisions, new departments, governance changes, production access and detailed technology and orchestration choices. Ambiguous or overlapping categories must be escalated rather than classified to bypass approval.
+
+## 5A. GOV-03 — Founder direct execution and exceptional override
+Normal governance and coordination procedures apply by default. The founder may explicitly direct an individual agent or team to execute an assignment without ordinary management routing, team formation, planning meetings or discretionary reviews. Such an instruction is an assignment-specific exception, not a permanent delegation or implicit approval of unspecified resources. Record the instruction, authorized scope, omitted procedures, material risks and outcome; inform relevant management without introducing an unnecessary approval bottleneck. Mandatory legal, safety, ethical, security, privacy, access, independent assurance and resource controls remain binding. If scope, budget or authority is unclear, seek clarification before exceeding approved limits. Agents cannot invoke founder override themselves or treat silence as authorization.
 
 ## 6. Organizational structure
 Maintain six logical abstraction levels: organization, department, agent team, agent, skill and tool. Organizations may be recursive; child businesses may own dedicated capabilities and consume authorized shared capabilities. Keep canonical definitions, ownership and references explicit. Separate business context, permissions, financial records and accountability. Teams may collaborate across departments within approved boundaries. Definitions are distinct from runtime instances.
