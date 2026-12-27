@@ -1,0 +1,6 @@
+# Handoff protocol
+At session start read root AGENTS.md and this folder; inspect actual Git branch, latest main and open PRs. Read canonical files relevant to the assignment. Do not rely on chat memory or assume previous work succeeded. Identify approved versus proposed decisions and current blockers. Ask only for missing material approvals; do not repeat settled interviews.
+
+During work use a feature branch and PR, preserve existing changes, validate YAML/JSON and references, record tests actually run. Do not merge without founder approval. Do not grant new authority or spend from roadmap instructions. No credentials, personal conversations, private customer data or sensitive founder details in this public repository.
+
+At each meaningful milestone update PROJECT_STATUS.md and NEXT_TASK.md in the same PR, and ROADMAP.md if scope changes. Record completed work, exact file/commit/PR references where available, tests and results, unresolved blockers, decisions and next concrete acceptance criteria. Append concise history for major decisions; use canonical ADRs for architecture decisions. Distinguish pending PR from merged work. Never claim unrun tests or future background work. Compatible clients must explicitly load this guidance if they do not automatically read root instructions.
