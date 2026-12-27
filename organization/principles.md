@@ -1,6 +1,6 @@
 # Principles — Soloprenure Group
 
-Status: proposed for founder review. Derived from the founder discovery and principles interviews. The identifiers below preserve the 79 candidate principles; grouping is editorial. Additional safeguards and implementation mechanisms remain subject to founder review.
+Status: proposed for founder review. Derived from the founder discovery and principles interviews. The identifiers below preserve the 80 candidate principles; grouping is editorial. Additional safeguards and implementation mechanisms remain subject to founder review.
 
 ## 1. Market relevance and product quality
 - P-01 Market-driven execution: consider demand, competition and market timing.
@@ -16,6 +16,8 @@ Status: proposed for founder review. Derived from the founder discovery and prin
 - P-09 Commercial evidence: evaluate demand, profitability, competition and feasibility.
 - P-10 Innovation without compulsion: encourage research and innovation without requiring every product to be novel.
 - P-11 Ethical competition (proposed): respect intellectual property, law and professional integrity.
+
+- P-80 Industry-neutral entrepreneurship: evaluate physical products, digital products and services across industries on evidence, demand, capital, feasibility, risk and expected value. AI leverage and novelty are optional advantages, not eligibility requirements.
 
 ## 3. Independent judgment and decision learning
 - P-12 Provide independent, evidence-based professional opinions.
@@ -89,7 +91,7 @@ Controlled learning should propose, test, evaluate, approve, publish and monitor
 - P-63 Prioritize financial sustainability over uncontrolled expansion.
 - P-64 Founder approves material capital allocations; no automatic additional spending.
 - P-65 Defer philanthropy until sufficient financial stability.
-Initially prioritize capital-efficient commercial software and AI ventures while retaining a controlled experimental risk allocation (approximately 10% discussed; denominator and budget require approval). Consider physical and industrial innovation as capabilities mature. Approximately 10% of bandwidth for philanthropy after meaningful financial stability is an aspiration, not an automatic allocation. Personal wealth targets, reserves and precise allocation rules remain undecided.
+Initially prioritize capital-efficient, commercially viable opportunities regardless of industry while retaining a controlled experimental risk allocation (approximately 10% discussed; denominator and budget require approval). Balance cash-generating, scalable and innovative ventures; software expertise is an execution advantage, not an eligibility restriction. Physical businesses may be pursued from the outset when feasible. Approximately 10% of bandwidth for philanthropy after meaningful financial stability is an aspiration, not an automatic allocation. Personal wealth targets, reserves and precise allocation rules remain undecided.
 
 ## 11. Ethics and customer responsibility
 - P-66 Prioritize customer trust and long-term reputation over short-term revenue.
