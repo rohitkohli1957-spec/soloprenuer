@@ -1,10 +1,181 @@
 status: proposed
+organization_id: ORG-SOLOPRENURE-GROUP
+objective_model:
+  levels:
+    - {id: O0, name: strategic, purpose: Permanent organizational outcomes}
+    - {id: O1, name: annual, purpose: Approved yearly targets}
+    - {id: O2, name: quarterly, purpose: Prioritized milestones and key results}
+    - {id: O3, name: execution, purpose: Department team and agent deliverables}
+  management_decisions:
+    - id: OM-01
+      status: founder_approved
+      statement: Founder and management agents collaboratively define objectives; agents may proactively propose targets and assess feasibility.
+    - id: OM-02
+      status: founder_approved
+      statement: Adapt performance evaluation to objective type, considering outcomes, decision quality, efficiency, constraints and learning where relevant.
+    - id: OM-03
+      status: founder_approved
+      statement: Combine scheduled reviews with event-driven reassessment and founder-approved revisions.
+  lifecycle:
+    - identify_ambition_or_opportunity
+    - assess_feasibility
+    - define_measurable_targets
+    - obtain_founder_approval
+    - decompose_into_authorized_deliverables
+    - execute_and_measure
+    - review_and_recommend
+  approval:
+    authority: founder
+    required_for: [new_organizational_objectives, target_changes, additional_resources, strategic_scope_changes]
+    absence_is_approval: false
+    delegated_execution: Within approved scope and resources only
+  review:
+    proposed_default_cadence: quarterly
+    event_triggers: [material_market_change, significant_performance_deviation, new_evidence, material_risk, resource_constraint]
+    automatic_target_changes: false
+  evaluation:
+    distinguish: [poor_execution, incorrect_assumptions, external_changes, resource_constraints, intelligent_experimentation]
+    department_examples:
+      D01: [evidence_quality, accuracy, discoveries, knowledge_gained]
+      D02: [decision_quality, commercial_outcomes, resource_efficiency]
+      D03: [product_quality, reliability, delivery, customer_value]
+      D04: [revenue, conversion, acquisition_cost, retention]
+      D05: [cost_efficiency, compliance, reliability, service_quality]
+  target_requirements: [objective_reference, metric_definition, baseline, target_value, unit, deadline, accountable_owner, evidence_source, approved_resources, approval_reference]
+  notes: Metric names and quarterly review cadence are proposed design guidance. No numerical targets, budgets, weights or new authority are approved by this file.
 objectives:
   - id: OBJ-001
     statement: Establish a reusable, industry-independent organizational capability system.
     owner: ORG-SOLOPRENURE-GROUP
     status: proposed
+    level: O0
+    category: foundational
+    targets: []
   - id: OBJ-002
     statement: Enable parent and child organizations to combine dedicated and shared capabilities without duplicating canonical definitions.
     owner: ORG-SOLOPRENURE-GROUP
     status: proposed
+    level: O0
+    category: foundational
+    targets: []
+  - id: OBJ-003
+    name: Financial independence
+    statement: Build sustainable profits, reserves and founder wealth.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [annual_net_profit, operating_cash_flow, financial_reserves, founder_net_worth]
+    targets: []
+  - id: OBJ-004
+    name: Business creation
+    statement: Launch and validate commercially viable businesses across industries.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [validated_ventures, commercial_launches, paying_customers]
+    targets: []
+  - id: OBJ-005
+    name: Product excellence
+    statement: Deliver reliable offerings that fulfill promises and mature toward industry leadership.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [customer_satisfaction, retention, defect_rate, promise_fulfillment]
+    targets: []
+  - id: OBJ-006
+    name: Brand recognition
+    statement: Build customer trust and market recognition.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [brand_awareness, reputation, customer_referrals]
+    targets: []
+  - id: OBJ-007
+    name: Research excellence
+    statement: Produce reliable independent scientific, technological and commercial research.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [evidence_quality, validated_findings, research_reproducibility]
+    targets: []
+  - id: OBJ-008
+    name: Innovation
+    statement: Pursue controlled experiments and valuable inventions.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [validated_experiments, useful_inventions, intellectual_property]
+    targets: []
+  - id: OBJ-009
+    name: Organizational intelligence
+    statement: Accumulate and reuse validated knowledge within authorized boundaries.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [knowledge_reuse, knowledge_quality, reusable_methodologies]
+    targets: []
+  - id: OBJ-010
+    name: Workforce excellence
+    statement: Improve professional capability, reliability and resource efficiency.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [execution_reliability, delivery_quality, execution_cost]
+    targets: []
+  - id: OBJ-011
+    name: Operational independence
+    statement: Progressively reduce unnecessary founder dependency while retaining founder authority and active involvement during the first three to four years.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [founder_operational_dependency, authorized_delegation, escalation_quality]
+    targets: []
+  - id: OBJ-012
+    name: Diversification
+    statement: Develop an opportunity-driven portfolio across industries and geographies.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [revenue_concentration, industry_concentration, geographic_concentration]
+    targets: []
+  - id: OBJ-013
+    name: Founder development
+    statement: Strengthen entrepreneurial and multidisciplinary competencies.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [demonstrated_competencies, applied_learning]
+    targets: []
+  - id: OBJ-014
+    name: Sustainable lifestyle
+    statement: Preserve intellectual freedom, sustainable workload and quality of life.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [founder_reported_workload, founder_reported_work_life_balance]
+    targets: []
+  - id: OBJ-015
+    name: Societal impact
+    statement: Contribute to broader societal development after financial stability and explicit approval.
+    owner: ORG-SOLOPRENURE-GROUP
+    status: proposed
+    level: O0
+    category: strategic
+    metrics: [approved_social_initiatives, measured_beneficiary_outcomes]
+    targets: []
+    activation_condition: Financial stability and explicit founder approval
+annual_objectives: []
+quarterly_objectives: []
+execution_objectives: []

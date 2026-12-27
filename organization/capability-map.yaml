@@ -20,3 +20,24 @@ capabilities:
     name: Operations and corporate services
     provider_department_id: D05
     availability: shared
+
+# Proposed capability taxonomy; not implemented services or agent definitions.
+status: proposed
+capability_groups:
+  - parent_capability_id: CAP-RESEARCH
+    competencies: [general_research, scientific_research, technology_research, market_intelligence, economic_financial_research, social_policy_research, data_analysis, experimental_research, evidence_validation, knowledge_management]
+  - parent_capability_id: CAP-STRATEGY
+    competencies: [opportunity_discovery, business_analysis, feasibility, portfolio_strategy, financial_planning, business_management, objective_planning, executive_coordination]
+  - parent_capability_id: CAP-PRODUCT
+    competencies: [product_management, research_and_development, experience_design, architecture, software_engineering, physical_engineering, quality_assurance, product_delivery]
+  - parent_capability_id: CAP-MARKETING
+    competencies: [branding, market_positioning, marketing, lead_generation, sales, distribution, customer_acquisition]
+  - parent_capability_id: CAP-OPERATIONS
+    competencies: [business_operations, customer_support, finance_accounting, procurement, legal_compliance, risk_management, administration, independent_audit]
+sharing_rules:
+  authorization_required: true
+  isolate_company_context: true
+  preserve_provenance_and_ownership: true
+  independent_audit_escalates_to: founder
+  qualified_human_review_where_required: true
+  service_contracts: deferred_to_department_design
