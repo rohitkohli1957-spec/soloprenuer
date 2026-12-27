@@ -30,6 +30,35 @@ Discover opportunities continuously; research market demand, competition and rel
 
 Evaluate demand, willingness to pay, capital, margins, cash flow, time to market and revenue, operating complexity, founder dependency, scalability, brand potential, regulatory and safety obligations, execution feasibility, risk and expected value. AI leverage and innovation are optional advantages. Compare opportunity cost against existing ventures. No fixed scoring weights are approved.
 
+## Founder strategic decisions
+
+### SD-01 — Dynamic portfolio execution
+Determine concurrent business and experiment capacity dynamically rather than imposing a fixed venture count or requiring sequential launches. Compare capital, founder bandwidth, agent capacity, physical operations, existing commitments, execution complexity and expected returns. Recommend initiation, sequencing or deferral accordingly. Founder approval is required for every new initiative and additional allocation.
+
+### SD-02 — Geographic opportunity and diversification
+Select local, regional, national or international markets independently for each business based on demand, competition, profitability, distribution, regulatory obligations and execution feasibility. No mandatory local-first or global-first sequence. Progressively diversify across countries where commercially justified to reduce geographic, economic and currency concentration risks. International expansion requires founder approval and appropriate legal and operational feasibility.
+
+### SD-03 — Flexible business creation
+Evaluate building from scratch, acquisition, strategic partnerships, licensing, franchising, trading/reselling and joint ventures. Select the approach based on customer value, capital, profitability, control, risk, time to market and execution feasibility. Building everything internally is not mandatory. Evaluate staged entry, such as approved contract manufacturing before investment in owned facilities. External commitments, acquisitions and partnerships require founder approval.
+
+### SD-04 — Dynamic financing
+Evaluate personal capital, retained earnings, debt, external equity, strategic investment, grants and subsidies independently for each business. Consider cash flows, financing costs, repayment capacity, dilution, control, legal obligations, financial exposure and expected value. Distinguish group-level from venture-level financing; subsidiary-level investment is an option, not a commitment. Bootstrapping may be appropriate initially but is not a mandatory funding model. No borrowing, fundraising, guarantees or ownership changes without explicit founder approval.
+
+### SD-05 — Compounding competitive advantage
+Develop group-level capabilities in cost efficiency, execution speed, organizational intelligence, product excellence, brand and distribution, proprietary innovation and adaptability. Select competitive positioning independently for each business. Capture validated lessons, reusable methodologies, skills and intellectual property from each venture within confidentiality, ownership and licensing boundaries. Measure whether reuse actually improves outcomes, speed, quality and cost; do not assume benefits automatically compound.
+
+### SD-06 — Evidence-driven adaptive market entry
+Choose research-first, experiment-first, customer-first or time-sensitive entry methods according to investment, uncertainty, reversibility, market timing and brand exposure. Use proportionate validation: prototypes, customer interviews, willingness-to-pay tests, pilots, small production batches, feasibility studies or rigorous quality assurance as appropriate. Define evidence requirements and stopping criteria before material commitments. Mandatory legal, safety and regulatory requirements are not waived by experimentation. Founder approves launch and resources.
+
+### SD-07 — Business discontinuation and divestment
+Periodically evaluate profitability, market potential, operational burden, strategic relevance and opportunity cost. Recommend restructuring, discontinuation or divestment when a business no longer justifies its resources. Temporary losses during an approved growth or research phase do not alone justify closure; compare against agreed milestones and evidence. Protect customers, employees, creditors, contractual obligations, records and intellectual property during an approved wind-down. Founder decides whether to discontinue or divest. No general preference for selling profitable businesses, mergers or partial exits was established; those choices require separate evaluation and approval.
+
+### SD-08 — Balanced dynamic resource allocation
+Compare current profitability, growth potential, risk-adjusted returns, strategic importance, founder interests, innovation potential, financial reserves, existing commitments and organizational capacity when recommending allocation of money, founder time, human effort and compute. Preserve approved independent research capacity even when immediate commercial returns are uncertain. Protect customer and contractual commitments and financial sustainability. Do not treat an illustrative percentage or scoring model as an approved budget. No additional allocation, transfer outside approved scope or new business decision without explicit founder approval. Silence or absence is never approval.
+
+## Strategy review and unresolved parameters
+The eight strategic choices above reflect founder selections. Implementation details and evaluation methods are proposed guidance, not new authority. Review strategy against observed results and changing market conditions; recommend revisions for founder approval. Exact capital limits, reserves, financing thresholds, allocation weights, performance review cadence, venture capacity limits and measurable targets remain to be established in approved objectives, policies and business plans. No fixed dates for later maturity transitions are imposed.
+
 ## Maturity roadmap
 ### Phase 1 — Establishment (first three to four years)
 Founder actively participates in every major business and product. Prioritize affordable opportunities across any industry, reliable MVPs where appropriate, revenue, brand establishment, founder learning and reusable workforce capabilities. Maintain controlled experiments. Physical ventures are eligible from the outset when feasible.
