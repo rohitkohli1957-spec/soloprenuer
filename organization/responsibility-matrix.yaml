@@ -16,3 +16,29 @@ responsibilities:
   - area: material decisions and external commitments
     group: approver
     company: proposer
+    final_authority: founder
+
+# Proposed functional allocations; no new delegated authority.
+decision_authority:
+  D1: assigned_professional_within_approved_scope
+  D2: authorized_team_lead_or_department_head
+  D3: founder
+  D4: founder
+functional_responsibilities:
+  - {area: research_and_evidence, lead_department: D01, contributors: [D02, D03, D04, D05]}
+  - {area: strategy_and_objective_proposals, lead_department: D02, contributors: [D01, D03, D04, D05], final_approval: founder}
+  - {area: product_design_and_delivery, lead_department: D03, contributors: [D01, D02, D04, D05]}
+  - {area: marketing_sales_and_distribution, lead_department: D04, contributors: [D01, D02, D03, D05]}
+  - {area: operations_and_corporate_services, lead_department: D05, contributors: [D02, D03, D04]}
+  - {area: independent_audit, lead_department: D05, escalation: founder, independence_required: true}
+  - {area: research_validation, lead_department: D01, independence_required_for_high_risk: true}
+  - {area: executive_coordination, lead_department: D02, final_authority: founder}
+reserved_authority:
+  owner: founder
+  decisions: [new_initiatives, new_departments, additional_resources, material_commitments, strategic_changes, governance_changes, production_access, detailed_technology_choices]
+  silence_is_approval: false
+  direct_execution_exception: GOV-03
+assurance:
+  reviewer_independent_of_author_for_high_risk: true
+  qualified_human_review_where_required: true
+  validation_is_not_authorization: true
