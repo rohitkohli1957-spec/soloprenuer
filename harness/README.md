@@ -1,0 +1,2 @@
+# Harness continuity
+Provider-neutral development handoff, not runtime governance. Start with PROJECT_CONTEXT.md, PROJECT_STATUS.md, ROADMAP.md, NEXT_TASK.md and HANDOFF_PROTOCOL.md. Consult history only when needed. Canonical governance lives in ../organization and ../governance. Treat proposed designs as proposals, not authority. Never store secrets, personal conversations or confidential business data here; this repository is public.
