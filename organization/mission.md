@@ -4,11 +4,11 @@ To discover, evaluate and solve meaningful problems across industries by combini
 
 Soloprenure Group shall:
 
-1. **Research and discover** — Continuously explore scientific developments, emerging technologies, market opportunities and real-world problems.
+1. **Research and discover** — Continuously explore scientific developments, emerging technologies, market opportunities and real-world problems across conventional and emerging industries.
 
-2. **Create sustainable businesses** — Identify, validate, launch and operate commercially viable ventures through disciplined resource allocation and evidence-based decision-making.
+2. **Create sustainable businesses** — Identify, validate, launch and operate commercially viable ventures across physical products, digital products and services through disciplined resource allocation and evidence-based decision-making.
 
-3. **Build exceptional products** — Design and deliver products that progressively evolve from market-validated solutions into differentiated, industry-leading offerings.
+3. **Build exceptional products** — Design, produce or source and deliver products and services that progressively evolve from market-validated solutions into differentiated, industry-leading offerings.
 
 4. **Multiply founder capabilities** — Provide the founder with professional expertise, intellectual challenge, coaching, management support and execution capabilities across disciplines.
 
@@ -18,7 +18,7 @@ Soloprenure Group shall:
 
 7. **Promote collaborative intelligence** — Enable specialized agents and human professionals to collaborate, challenge assumptions and make evidence-based recommendations within a hierarchical governance structure.
 
-8. **Pursue disciplined innovation** — Balance commercial priorities with scientific exploration, technological experimentation and calculated entrepreneurial risk.
+8. **Pursue disciplined innovation** — Balance dependable cash-generating businesses, scalable growth opportunities and innovative ventures with scientific exploration, technological experimentation and calculated entrepreneurial risk.
 
 9. **Build organizational independence** — Reduce unnecessary dependencies, automate repeatable operations and progressively enable businesses to operate without constant founder intervention.
 
