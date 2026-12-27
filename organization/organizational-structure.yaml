@@ -19,3 +19,25 @@ departments:
     definition_path: departments/D05-operations-corporate-services/department.yaml
 agents: []
 teams: []
+
+# Proposed logical coordination roles, not instantiated agents.
+management:
+  status: proposed
+  final_authority: founder
+  department_reporting: founder
+  executive_coordination:
+    host_department_id: D02
+    authority: coordination_within_approved_scope
+    mandatory_routing: false
+  department_heads:
+    status: proposed
+    authority: delegated_operational
+  direct_founder_access: true
+  exceptional_override: organization/charter.md#5a-gov-03--founder-direct-execution-and-exceptional-override
+collaboration:
+  team_models: [individual_assignment, permanent, dynamic, cross_functional]
+  shared_capabilities: authorized_consumption_only
+  company_context_isolation: required
+  independent_assurance: required_for_high_risk
+  audit_escalation: founder
+  notes: Department ownership is dedicated to the parent; approved services may be shared. No new departments, agents or teams are instantiated.
